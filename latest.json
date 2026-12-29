@@ -1,14 +1,14 @@
 {
-  "version": "2.1",
-  "code": 17,
+  "version": "2.2",
+  "code": 18,
   "date": "2026-12-29",
-  "title": "Connect a TV, updates in the app and your treadmill",
+  "title": "Treadmill control",
   "notes": [
-    "Connect a TV or tablet to sync from your phone. Both screens show the same code, and you say on each that it matches. There is nothing to type on the TV.",
-    "The app looks for new versions once a day and can download them for you. Android asks before it installs anything. You can turn this off in Settings.",
-    "Treadmill workouts can show the live speed and incline of a treadmill that works with iFIT, and save the distance. The app only reads. You start, change and stop the belt on the treadmill."
+    "The app can set the speed and incline of your treadmill in a workout. It is off until you have done a slow 3 minute test, in Settings, Treadmill.",
+    "You always start and stop the belt on the treadmill. The app warns you for 5 seconds before it goes faster or steeper, changes it in small steps, and never goes past the top speed you set.",
+    "Your buttons always win. Press speed or incline on the treadmill and the app stops changing it until you hand it back. It also stops if the connection drops."
   ],
-  "file": "Groundwork-2.1.apk",
-  "size": 17842743,
-  "sha256": "63e30bae20390a3ae4045a1a8e758f2029769885a8d5129dbd86f79eb9bda4df"
+  "file": "Groundwork-2.2.apk",
+  "size": 17943851,
+  "sha256": "eb4e04b9406c6245c3aa35f72909a15eeaf092003fb1144f75de0dcab002468b"
 }
