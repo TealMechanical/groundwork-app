@@ -1,0 +1,14 @@
+{
+  "version": "2.1",
+  "code": 17,
+  "date": "2026-12-29",
+  "title": "Connect a TV, updates in the app and your treadmill",
+  "notes": [
+    "Connect a TV or tablet to sync from your phone. Both screens show the same code, and you say on each that it matches. There is nothing to type on the TV.",
+    "The app looks for new versions once a day and can download them for you. Android asks before it installs anything. You can turn this off in Settings.",
+    "Treadmill workouts can show the live speed and incline of a treadmill that works with iFIT, and save the distance. The app only reads. You start, change and stop the belt on the treadmill."
+  ],
+  "file": "Groundwork-2.1.apk",
+  "size": 17842743,
+  "sha256": "63e30bae20390a3ae4045a1a8e758f2029769885a8d5129dbd86f79eb9bda4df"
+}
