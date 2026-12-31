@@ -1,3 +1,3 @@
 # Groundwork downloads
 
-Install `Groundwork-2.2.apk` on an Android phone, tablet or TV. The app then finds new versions by itself. `Groundwork-watch-2.2.apk` is the watch app.
+Install `Groundwork-2.3.apk` on an Android phone, tablet or TV. The app then finds new versions by itself. `Groundwork-watch-2.3.apk` is the watch app.
