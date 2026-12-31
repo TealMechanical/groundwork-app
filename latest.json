@@ -1,14 +1,14 @@
 {
-  "version": "2.3",
-  "code": 19,
+  "version": "2.4",
+  "code": 20,
   "date": "2027-01-01",
-  "title": "Treadmill control says what it is doing",
+  "title": "Your real treadmill workout",
   "notes": [
-    "The workout screen now says why the app is not changing the treadmill, for example when control is off or in a free run.",
-    "The app unlocks the treadmill before its first change, the way iFIT does. Before, it waited for the treadmill to ask.",
-    "Settings, Treadmill, Report lists what the app asked and what the treadmill answered."
+    "Treadmill workouts now save the speed and incline you really did, and show them next to the plan for each interval. Open a workout in Run, History.",
+    "Calories for treadmill workouts now count the incline, and treat walking parts of a run as walking.",
+    "If the treadmill's connection drops for a while, the distance is filled in from the treadmill when it reconnects."
   ],
-  "file": "Groundwork-2.3.apk",
-  "size": 17945335,
-  "sha256": "3702a34602a7fb21529dba9139bcd6e63b22c6ed5af34cffa32a1c013f0bb348"
+  "file": "Groundwork-2.4.apk",
+  "size": 17948351,
+  "sha256": "e832ddb7b990bb07420726fe293df1f57a2d4e1f31efd62a687ca1cad5b4f12b"
 }
