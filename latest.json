@@ -1,16 +1,12 @@
 {
-  "version": "2.6",
-  "code": 22,
+  "version": "2.6.1",
+  "code": 23,
   "date": "2027-01-01",
-  "title": "Heart rate treadmill, check-in, your own food and warm-up sets",
+  "title": "Version number on the watch",
   "notes": [
-    "Treadmill control eases the incline or speed down when your watch shows a heart rate above your limit. It only goes down by itself, never above your plan. Limits are in Settings, Treadmill.",
-    "A weekly check-in shows your workouts, weight, sleep and strength for the week, and what to change next.",
-    "Add food that is not in the app's recipes, with calories or kilojoules and protein. It counts towards your day.",
-    "One or two lighter warm-up sets come before your first heavy lifts, with the weights worked out. You can turn them off in Settings.",
-    "The phone can now send new versions to the watch. The watch needs this version from your PC first."
+    "The watch app shows its version when you open it without a workout running."
   ],
-  "file": "Groundwork-2.6.apk",
-  "size": 18543077,
-  "sha256": "571aeafdf3fcff0615d752c8b08e71b58aea317d5a59c18f431bfaf6c8396717"
+  "file": "Groundwork-2.6.1.apk",
+  "size": 18543205,
+  "sha256": "1204d7006b7ca851e88cfa19348652793be85add5cd5ed1156b40f717d713b1e"
 }
