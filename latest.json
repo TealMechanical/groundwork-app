@@ -1,12 +1,15 @@
 {
-  "version": "2.6.1",
-  "code": 23,
+  "version": "2.7",
+  "code": 24,
   "date": "2027-01-01",
-  "title": "Version number on the watch",
+  "title": "Resistance band workouts",
   "notes": [
-    "The watch app shows its version when you open it without a workout running."
+    "Resistance band workouts for a set with handles, door anchor and ankle straps: full body, upper body, lower body, arms and shoulders, or core, from 10 minutes. Open Resistance bands on the Today page.",
+    "28 new band exercises, each with its own animation, instructions and trainer voice.",
+    "Bands can be part of your weekly plan: mixed in, one workout a week, or all strength workouts.",
+    "Choose the bands you own. The app suggests which to clip on, tells you where the door anchor goes, and moves you up as you get stronger."
   ],
-  "file": "Groundwork-2.6.1.apk",
-  "size": 18543205,
-  "sha256": "1204d7006b7ca851e88cfa19348652793be85add5cd5ed1156b40f717d713b1e"
+  "file": "Groundwork-2.7.apk",
+  "size": 20699997,
+  "sha256": "3d0656d68d99321e11b9ee8e689841b283f2ee68b54ed89ab4096e1dcc0072a0"
 }
