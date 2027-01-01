@@ -1,13 +1,16 @@
 {
-  "version": "2.5",
-  "code": 21,
+  "version": "2.6",
+  "code": 22,
   "date": "2027-01-01",
-  "title": "Time of day, and a count that matches the trainer",
+  "title": "Heart rate treadmill, check-in, your own food and warm-up sets",
   "notes": [
-    "The time of day is on the workout screen, on the phone and on the watch.",
-    "The rep count on the screen now matches the trainer's voice. Both count a rep once it is finished, so a set starts at 0."
+    "Treadmill control eases the incline or speed down when your watch shows a heart rate above your limit. It only goes down by itself, never above your plan. Limits are in Settings, Treadmill.",
+    "A weekly check-in shows your workouts, weight, sleep and strength for the week, and what to change next.",
+    "Add food that is not in the app's recipes, with calories or kilojoules and protein. It counts towards your day.",
+    "One or two lighter warm-up sets come before your first heavy lifts, with the weights worked out. You can turn them off in Settings.",
+    "The phone can now send new versions to the watch. The watch needs this version from your PC first."
   ],
-  "file": "Groundwork-2.5.apk",
-  "size": 17948663,
-  "sha256": "47db727bd613f05bc6dbc4d1ab6257dc580d4f795e2b78f5d09d9d5b5430ee64"
+  "file": "Groundwork-2.6.apk",
+  "size": 18543077,
+  "sha256": "571aeafdf3fcff0615d752c8b08e71b58aea317d5a59c18f431bfaf6c8396717"
 }
