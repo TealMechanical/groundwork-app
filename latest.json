@@ -1,14 +1,13 @@
 {
-  "version": "2.4",
-  "code": 20,
+  "version": "2.5",
+  "code": 21,
   "date": "2027-01-01",
-  "title": "Your real treadmill workout",
+  "title": "Time of day, and a count that matches the trainer",
   "notes": [
-    "Treadmill workouts now save the speed and incline you really did, and show them next to the plan for each interval. Open a workout in Run, History.",
-    "Calories for treadmill workouts now count the incline, and treat walking parts of a run as walking.",
-    "If the treadmill's connection drops for a while, the distance is filled in from the treadmill when it reconnects."
+    "The time of day is on the workout screen, on the phone and on the watch.",
+    "The rep count on the screen now matches the trainer's voice. Both count a rep once it is finished, so a set starts at 0."
   ],
-  "file": "Groundwork-2.4.apk",
-  "size": 17948351,
-  "sha256": "e832ddb7b990bb07420726fe293df1f57a2d4e1f31efd62a687ca1cad5b4f12b"
+  "file": "Groundwork-2.5.apk",
+  "size": 17948663,
+  "sha256": "47db727bd613f05bc6dbc4d1ab6257dc580d4f795e2b78f5d09d9d5b5430ee64"
 }
