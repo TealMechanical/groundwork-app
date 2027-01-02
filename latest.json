@@ -1,15 +1,17 @@
 {
-  "version": "2.7",
-  "code": 24,
-  "date": "2027-01-01",
-  "title": "Resistance band workouts",
+  "version": "2.8",
+  "code": 25,
+  "date": "2027-01-02",
+  "title": "Weekly cardio target and keeping weight off",
   "notes": [
-    "Resistance band workouts for a set with handles, door anchor and ankle straps: full body, upper body, lower body, arms and shoulders, or core, from 10 minutes. Open Resistance bands on the Today page.",
-    "28 new band exercises, each with its own animation, instructions and trainer voice.",
-    "Bands can be part of your weekly plan: mixed in, one workout a week, or all strength workouts.",
-    "Choose the bands you own. The app suggests which to clip on, tells you where the door anchor goes, and moves you up as you get stronger."
+    "Weight loss plans have a weekly cardio target. It starts near what you do now and builds to 150 minutes a week, or up to 300 if you choose.",
+    "Brisk walks recorded on your watch count towards it. One tap adds the walks you still need to your plan.",
+    "The weekly check-in shows your cardio total and next week's target.",
+    "A keep it off stage when you reach your goal weight: food matches what you burn, and your cardio and strength work carry on.",
+    "At least two strength workouts a week stay in weight loss plans, with the option of a third.",
+    "Steady cardio workouts get longer over the months, within the time you set."
   ],
-  "file": "Groundwork-2.7.apk",
-  "size": 20699997,
-  "sha256": "3d0656d68d99321e11b9ee8e689841b283f2ee68b54ed89ab4096e1dcc0072a0"
+  "file": "Groundwork-2.8.apk",
+  "size": 20706533,
+  "sha256": "032f65eb63bf25b661cefdd1dcfa4b74d8f97822ab3e20d6c055acede95c1233"
 }
